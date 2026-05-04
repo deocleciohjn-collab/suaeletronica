@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assistência Técnica Profissional</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0b0f1a;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #020617;
+}
+
+header h1 {
+  color: #22c55e;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(rgba(2,6,23,0.8), rgba(2,6,23,0.9)),
+              url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc');
+  background-size: cover;
+}
+
+.hero h2 {
+  font-size: 2.8em;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.2em;
+}
+
+.btn {
+  background: #22c55e;
+  padding: 12px 25px;
+  border-radius: 8px;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 40px;
+  color: #22c55e;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #020617;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #020617;
+  box-shadow: 0 0 15px #22c55e33;
+}
+
+.about {
+  max-width: 800px;
+  margin: auto;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #22c55e;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+  color: #000;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>TechFix</h1>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Assistência Técnica Especializada</h2>
+    <p>Conserto rápido, seguro e com garantia</p>
+    <a href="https://wa.me/5599999999999" class="btn">Fale no WhatsApp</a>
+  </div>
+</section>
+
+<section id="servicos" class="section">
+  <h2>Nossos Serviços</h2>
+  <div class="services">
+    <div class="card">
+      <h3>TVs</h3>
+      <p>Reparo de TVs Smart, LED e LCD</p>
+    </div>
+    <div class="card">
+      <h3>Celulares</h3>
+      <p>Troca de tela, bateria e software</p>
+    </div>
+    <div class="card">
+      <h3>Notebooks</h3>
+      <p>Formatação, upgrades e manutenção</p>
+    </div>
+    <div class="card">
+      <h3>Placas</h3>
+      <p>Reparo técnico especializado</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <h2>Sobre Nós</h2>
+  <div class="about">
+    <p>
+      Somos especialistas em manutenção de eletrônicos, oferecendo atendimento rápido,
+      diagnóstico preciso e soluções confiáveis para nossos clientes.
+    </p>
+  </div>
+</section>
+
+<section id="contato" class="section">
+  <h2>Contato</h2>
+  <p>WhatsApp: (99) 98139-0851</p>
+  <p>Email: contato@techfix.com</p>
+  <p>Atendimento em toda a região</p>
+</section>
+
+<a href="https://wa.me/5599999999999" class="whatsapp">💬</a>
+
+<footer>
+  <p>© 2026 TechFix - Assistência Técnica</p>
+</footer>
+
+</body>
+</html>
